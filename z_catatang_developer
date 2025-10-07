@@ -1,0 +1,66 @@
+###import di blade
+  @php
+    use App\Helpers\Fungsi;
+    use App\Helpers\GetSettings;
+  @endphp
+
+
+
+DASHBOARD
+ └── Ringkasan Aktivitas
+     • Menampilkan statistik umum organisasi seperti jumlah kader, agenda, dan publikasi terbaru.
+
+ORGANISASI
+ ├── Struktur Organisasi
+     • Visualisasi dan pengelolaan hierarki pengurus tingkat cabang, komisariat, dan rayon.
+ └── Data Cabang / Komisariat / Rayon
+     • CRUD data unit organisasi beserta pengurus dan afiliasi kadernya.
+
+KADERISASI
+ ├── Data Kader
+     • Manajemen data kader, status keaktifan, dan riwayat pelatihan.
+ ├── Level & Jenjang
+     • Pengaturan tingkatan kaderisasi (PKD, PKL, PKN, dan seterusnya).
+ └── Agenda & Pelatihan
+     • Penjadwalan, pendaftaran, dan laporan kegiatan kaderisasi.
+
+PUBLIKASI & PERPUSTAKAAN
+ ├── Artikel
+     • CRUD artikel berita, opini, dan publikasi kegiatan.
+ ├── Review Artikel
+     • Proses verifikasi dan moderasi artikel sebelum diterbitkan.
+ ├── Galeri
+     • Upload dan manajemen foto atau video dokumentasi kegiatan.
+ └── Perpustakaan Digital
+     • Manajemen koleksi buku digital dan dokumen bacaan kader.
+
+LAPORAN
+ ├── Laporan Kaderisasi
+     • Rekap jumlah kader per level, jenjang, dan wilayah.
+ ├── Laporan Agenda
+     • Laporan kegiatan dan partisipasi per periode atau jenis kegiatan.
+ └── Laporan Publikasi
+     • Statistik artikel, galeri, dan aktivitas publikasi kader.
+
+MASTER DATA
+ ├── Universitas / Fakultas / Prodi
+     • Master akademik untuk relasi kader dengan institusi pendidikan.
+ ├── Kategori Umum
+     • Master kategori (jenis kegiatan, tema, tipe publikasi, dll).
+ ├── Level Kaderisasi
+     • Master daftar level formal dalam proses kaderisasi.
+ └── Lokasi
+     • Master data wilayah (provinsi, kabupaten, kecamatan, kelurahan).
+
+ADMINISTRASI SISTEM
+ ├── Data User
+     • CRUD akun pengguna aplikasi.
+ ├── Role & Permission
+     • Pengaturan hak akses berbasis peran (RBAC).
+ ├── Menu Management
+     • Kelola struktur dan akses menu untuk tiap role.
+ ├── General Settings
+     • Konfigurasi umum sistem seperti nama organisasi, logo, dan tema.
+ └── Profil Saya
+     • Edit profil pribadi dan ubah kata sandi pengguna.
+

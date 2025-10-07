@@ -1,0 +1,11 @@
+{
+    "name": "Kaderisasi",
+    "alias": "kaderisasi",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Kaderisasi\\Providers\\KaderisasiServiceProvider"
+    ],
+    "files": []
+}

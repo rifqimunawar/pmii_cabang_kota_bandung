@@ -1,0 +1,11 @@
+{
+    "name": "Publikasi",
+    "alias": "publikasi",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Publikasi\\Providers\\PublikasiServiceProvider"
+    ],
+    "files": []
+}

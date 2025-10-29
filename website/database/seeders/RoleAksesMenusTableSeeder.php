@@ -917,7 +917,7 @@ class RoleAksesMenusTableSeeder extends Seeder
             ),
             56 => 
             array (
-                'id' => 967,
+                'id' => 998,
                 'role_id' => 1,
                 'menu_id' => 1,
                 'can_create' => 1,
@@ -928,12 +928,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:27',
+                'updated_at' => '2025-10-29 21:09:27',
             ),
             57 => 
             array (
-                'id' => 968,
+                'id' => 999,
                 'role_id' => 1,
                 'menu_id' => 2,
                 'can_create' => 1,
@@ -944,12 +944,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:27',
+                'updated_at' => '2025-10-29 21:09:27',
             ),
             58 => 
             array (
-                'id' => 969,
+                'id' => 1000,
                 'role_id' => 1,
                 'menu_id' => 4,
                 'can_create' => 1,
@@ -960,12 +960,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:27',
+                'updated_at' => '2025-10-29 21:09:27',
             ),
             59 => 
             array (
-                'id' => 970,
+                'id' => 1001,
                 'role_id' => 1,
                 'menu_id' => 5,
                 'can_create' => 1,
@@ -976,12 +976,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:27',
+                'updated_at' => '2025-10-29 21:09:27',
             ),
             60 => 
             array (
-                'id' => 971,
+                'id' => 1002,
                 'role_id' => 1,
                 'menu_id' => 8,
                 'can_create' => 1,
@@ -992,12 +992,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:27',
+                'updated_at' => '2025-10-29 21:09:27',
             ),
             61 => 
             array (
-                'id' => 972,
+                'id' => 1003,
                 'role_id' => 1,
                 'menu_id' => 3,
                 'can_create' => 1,
@@ -1008,12 +1008,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:27',
+                'updated_at' => '2025-10-29 21:09:27',
             ),
             62 => 
             array (
-                'id' => 973,
+                'id' => 1004,
                 'role_id' => 1,
                 'menu_id' => 9,
                 'can_create' => 1,
@@ -1024,12 +1024,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:27',
+                'updated_at' => '2025-10-29 21:09:27',
             ),
             63 => 
             array (
-                'id' => 974,
+                'id' => 1005,
                 'role_id' => 1,
                 'menu_id' => 10,
                 'can_create' => 1,
@@ -1040,12 +1040,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:27',
+                'updated_at' => '2025-10-29 21:09:27',
             ),
             64 => 
             array (
-                'id' => 975,
+                'id' => 1006,
                 'role_id' => 1,
                 'menu_id' => 11,
                 'can_create' => 1,
@@ -1056,12 +1056,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:27',
+                'updated_at' => '2025-10-29 21:09:27',
             ),
             65 => 
             array (
-                'id' => 976,
+                'id' => 1007,
                 'role_id' => 1,
                 'menu_id' => 31,
                 'can_create' => 1,
@@ -1072,12 +1072,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:27',
+                'updated_at' => '2025-10-29 21:09:27',
             ),
             66 => 
             array (
-                'id' => 977,
+                'id' => 1008,
                 'role_id' => 1,
                 'menu_id' => 45,
                 'can_create' => 1,
@@ -1088,12 +1088,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:27',
+                'updated_at' => '2025-10-29 21:09:27',
             ),
             67 => 
             array (
-                'id' => 978,
+                'id' => 1009,
                 'role_id' => 1,
                 'menu_id' => 58,
                 'can_create' => 1,
@@ -1104,12 +1104,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:27',
+                'updated_at' => '2025-10-29 21:09:27',
             ),
             68 => 
             array (
-                'id' => 979,
+                'id' => 1010,
                 'role_id' => 1,
                 'menu_id' => 59,
                 'can_create' => 1,
@@ -1120,12 +1120,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:27',
+                'updated_at' => '2025-10-29 21:09:27',
             ),
             69 => 
             array (
-                'id' => 980,
+                'id' => 1011,
                 'role_id' => 1,
                 'menu_id' => 60,
                 'can_create' => 1,
@@ -1136,12 +1136,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:27',
+                'updated_at' => '2025-10-29 21:09:27',
             ),
             70 => 
             array (
-                'id' => 981,
+                'id' => 1012,
                 'role_id' => 1,
                 'menu_id' => 61,
                 'can_create' => 1,
@@ -1152,12 +1152,28 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:27',
+                'updated_at' => '2025-10-29 21:09:27',
             ),
             71 => 
             array (
-                'id' => 982,
+                'id' => 1013,
+                'role_id' => 1,
+                'menu_id' => 66,
+                'can_create' => 1,
+                'can_read' => 1,
+                'can_update' => 1,
+                'can_delete' => 1,
+                'created_by' => 'rifqi',
+                'updated_by' => 'rifqi',
+                'deleted_by' => NULL,
+                'deleted_at' => NULL,
+                'created_at' => '2025-10-29 21:09:27',
+                'updated_at' => '2025-10-29 21:09:27',
+            ),
+            72 => 
+            array (
+                'id' => 1014,
                 'role_id' => 1,
                 'menu_id' => 46,
                 'can_create' => 1,
@@ -1168,12 +1184,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:28',
+                'updated_at' => '2025-10-29 21:09:28',
             ),
-            72 => 
+            73 => 
             array (
-                'id' => 983,
+                'id' => 1015,
                 'role_id' => 1,
                 'menu_id' => 49,
                 'can_create' => 1,
@@ -1184,12 +1200,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:28',
+                'updated_at' => '2025-10-29 21:09:28',
             ),
-            73 => 
+            74 => 
             array (
-                'id' => 984,
+                'id' => 1016,
                 'role_id' => 1,
                 'menu_id' => 47,
                 'can_create' => 1,
@@ -1200,12 +1216,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:28',
+                'updated_at' => '2025-10-29 21:09:28',
             ),
-            74 => 
+            75 => 
             array (
-                'id' => 985,
+                'id' => 1017,
                 'role_id' => 1,
                 'menu_id' => 48,
                 'can_create' => 1,
@@ -1216,12 +1232,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:28',
+                'updated_at' => '2025-10-29 21:09:28',
             ),
-            75 => 
+            76 => 
             array (
-                'id' => 986,
+                'id' => 1018,
                 'role_id' => 1,
                 'menu_id' => 50,
                 'can_create' => 1,
@@ -1232,12 +1248,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:28',
+                'updated_at' => '2025-10-29 21:09:28',
             ),
-            76 => 
+            77 => 
             array (
-                'id' => 987,
+                'id' => 1019,
                 'role_id' => 1,
                 'menu_id' => 51,
                 'can_create' => 1,
@@ -1248,12 +1264,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:28',
+                'updated_at' => '2025-10-29 21:09:28',
             ),
-            77 => 
+            78 => 
             array (
-                'id' => 988,
+                'id' => 1020,
                 'role_id' => 1,
                 'menu_id' => 52,
                 'can_create' => 1,
@@ -1264,12 +1280,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:28',
+                'updated_at' => '2025-10-29 21:09:28',
             ),
-            78 => 
+            79 => 
             array (
-                'id' => 989,
+                'id' => 1021,
                 'role_id' => 1,
                 'menu_id' => 53,
                 'can_create' => 1,
@@ -1280,12 +1296,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:28',
+                'updated_at' => '2025-10-29 21:09:28',
             ),
-            79 => 
+            80 => 
             array (
-                'id' => 990,
+                'id' => 1022,
                 'role_id' => 1,
                 'menu_id' => 62,
                 'can_create' => 1,
@@ -1296,12 +1312,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:28',
+                'updated_at' => '2025-10-29 21:09:28',
             ),
-            80 => 
+            81 => 
             array (
-                'id' => 991,
+                'id' => 1023,
                 'role_id' => 1,
                 'menu_id' => 63,
                 'can_create' => 1,
@@ -1312,12 +1328,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:28',
+                'updated_at' => '2025-10-29 21:09:28',
             ),
-            81 => 
+            82 => 
             array (
-                'id' => 992,
+                'id' => 1024,
                 'role_id' => 1,
                 'menu_id' => 64,
                 'can_create' => 1,
@@ -1328,12 +1344,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:28',
+                'updated_at' => '2025-10-29 21:09:28',
             ),
-            82 => 
+            83 => 
             array (
-                'id' => 993,
+                'id' => 1025,
                 'role_id' => 1,
                 'menu_id' => 65,
                 'can_create' => 1,
@@ -1344,12 +1360,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:28',
+                'updated_at' => '2025-10-29 21:09:28',
             ),
-            83 => 
+            84 => 
             array (
-                'id' => 994,
+                'id' => 1026,
                 'role_id' => 1,
                 'menu_id' => 54,
                 'can_create' => 1,
@@ -1360,12 +1376,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:28',
+                'updated_at' => '2025-10-29 21:09:28',
             ),
-            84 => 
+            85 => 
             array (
-                'id' => 995,
+                'id' => 1027,
                 'role_id' => 1,
                 'menu_id' => 55,
                 'can_create' => 1,
@@ -1376,12 +1392,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:28',
+                'updated_at' => '2025-10-29 21:09:28',
             ),
-            85 => 
+            86 => 
             array (
-                'id' => 996,
+                'id' => 1028,
                 'role_id' => 1,
                 'menu_id' => 56,
                 'can_create' => 1,
@@ -1392,12 +1408,12 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:28',
+                'updated_at' => '2025-10-29 21:09:28',
             ),
-            86 => 
+            87 => 
             array (
-                'id' => 997,
+                'id' => 1029,
                 'role_id' => 1,
                 'menu_id' => 57,
                 'can_create' => 1,
@@ -1408,8 +1424,8 @@ class RoleAksesMenusTableSeeder extends Seeder
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
-                'created_at' => '2025-10-10 16:40:31',
-                'updated_at' => '2025-10-10 16:40:31',
+                'created_at' => '2025-10-29 21:09:28',
+                'updated_at' => '2025-10-29 21:09:28',
             ),
         ));
         

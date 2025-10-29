@@ -10688,6 +10688,206 @@ class LogActvitiesTableSeeder extends Seeder
                 'created_at' => '2025-10-10 16:57:53',
                 'updated_at' => '2025-10-10 16:57:53',
             ),
+            397 => 
+            array (
+                'id' => 398,
+                'user_id' => 2,
+                'username' => 'rifqi',
+                'activity' => 'login',
+                'model_type' => NULL,
+                'model_id' => NULL,
+                'changes' => NULL,
+                'url_access' => NULL,
+                'ip_address' => '127.0.0.1',
+            'user_agent' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36',
+                'deleted_at' => NULL,
+                'created_at' => '2025-10-29 20:42:41',
+                'updated_at' => '2025-10-29 20:42:41',
+            ),
+            398 => 
+            array (
+                'id' => 399,
+                'user_id' => 2,
+                'username' => 'rifqi',
+                'activity' => 'Update Agenda',
+                'model_type' => 'Modules\\Kaderisasi\\Models\\Agenda',
+                'model_id' => '9',
+                'changes' => '{
+"peserta": {
+"from": "[\\"42\\",\\"13\\"]",
+"to": "[\\"44\\",\\"41\\",\\"42\\",\\"13\\"]"
+},
+"updated_at": {
+"from": "2025-10-09T16:34:49.000000Z",
+"to": "2025-10-29 20:45:01"
+}
+}',
+                'url_access' => 'http://127.0.0.1:8000/kaderisasi/agenda/store',
+                'ip_address' => '127.0.0.1',
+            'user_agent' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36',
+                'deleted_at' => NULL,
+                'created_at' => '2025-10-29 20:45:01',
+                'updated_at' => '2025-10-29 20:45:01',
+            ),
+            399 => 
+            array (
+                'id' => 400,
+                'user_id' => 2,
+                'username' => 'rifqi',
+                'activity' => 'Hapus Kader',
+                'model_type' => 'Modules\\Kaderisasi\\Models\\Kader',
+                'model_id' => '11',
+                'changes' => '{
+"id": 11,
+"uuid": "34ee9a35-2ed1-45f5-b9ae-753a09b42d60",
+"fullname": "Kiara Tolol",
+"komisariat_id": 1,
+"rayon_id": 1,
+"user_id": 10,
+"level_kaderisasi_id": 5,
+"nim_nik": "624321111111",
+"jk": "P",
+"tempat_lahir": "Ea ratione fugit qu",
+"tgl_lahir": "1998-03-15",
+"alamat": "Praesentium exercita",
+"alamat_domisili": null,
+"sma": "Voluptatem maxime su",
+"thn_lulus_sma": "5521",
+"thn_masuk": "2024",
+"prodi": null,
+"no_telp": null,
+"thn_mapaba": "2021",
+"thn_pkd": null,
+"thn_pkl": null,
+"thn_pkn": null,
+"created_by": "rifqi",
+"updated_by": "unknown",
+"deleted_by": "rifqi",
+"deleted_at": "2025-10-29T14:01:44.000000Z",
+"created_at": "2025-10-07T03:02:06.000000Z",
+"updated_at": "2025-10-29T14:01:44.000000Z"
+}',
+                'url_access' => 'http://127.0.0.1:8000/kaderisasi/kader/11/del',
+                'ip_address' => '127.0.0.1',
+            'user_agent' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36',
+                'deleted_at' => NULL,
+                'created_at' => '2025-10-29 21:01:44',
+                'updated_at' => '2025-10-29 21:01:44',
+            ),
+            400 => 
+            array (
+                'id' => 401,
+                'user_id' => 2,
+                'username' => 'rifqi',
+                'activity' => 'Hapus Kader',
+                'model_type' => 'Modules\\Kaderisasi\\Models\\Kader',
+                'model_id' => '10',
+                'changes' => '{
+"id": 10,
+"uuid": "05d4278c-8375-4b82-a71f-2acfd98992d0",
+"fullname": "Kiara Tolol",
+"komisariat_id": 1,
+"rayon_id": 1,
+"user_id": 10,
+"level_kaderisasi_id": 5,
+"nim_nik": "624321111111",
+"jk": "P",
+"tempat_lahir": "Ea ratione fugit qu",
+"tgl_lahir": "1998-03-15",
+"alamat": "Praesentium exercita",
+"alamat_domisili": null,
+"sma": "Voluptatem maxime su",
+"thn_lulus_sma": "5521",
+"thn_masuk": "2024",
+"prodi": null,
+"no_telp": null,
+"thn_mapaba": "2021",
+"thn_pkd": null,
+"thn_pkl": null,
+"thn_pkn": null,
+"created_by": "rifqi",
+"updated_by": "unknown",
+"deleted_by": "rifqi",
+"deleted_at": "2025-10-29T14:01:49.000000Z",
+"created_at": "2025-10-07T03:02:06.000000Z",
+"updated_at": "2025-10-29T14:01:49.000000Z"
+}',
+                'url_access' => 'http://127.0.0.1:8000/kaderisasi/kader/10/del',
+                'ip_address' => '127.0.0.1',
+            'user_agent' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36',
+                'deleted_at' => NULL,
+                'created_at' => '2025-10-29 21:01:49',
+                'updated_at' => '2025-10-29 21:01:49',
+            ),
+            401 => 
+            array (
+                'id' => 402,
+                'user_id' => 2,
+                'username' => 'rifqi',
+                'activity' => 'Tambah Menu',
+                'model_type' => 'Modules\\Settings\\Models\\Menu',
+                'model_id' => '66',
+                'changes' => '{
+"title": {
+"from": null,
+"to": "Template CRUD"
+},
+"url": {
+"from": null,
+"to": "\\/master\\/template_crud"
+},
+"icon": {
+"from": null,
+"to": null
+},
+"is_aktif": {
+"from": null,
+"to": "1"
+},
+"parent_id": {
+"from": null,
+"to": "11"
+},
+"created_by": {
+"from": null,
+"to": "rifqi"
+},
+"updated_at": {
+"from": null,
+"to": "2025-10-29 21:09:10"
+},
+"created_at": {
+"from": null,
+"to": "2025-10-29 21:09:10"
+},
+"id": {
+"from": null,
+"to": 66
+}
+}',
+                'url_access' => 'http://127.0.0.1:8000/settings/menu/store',
+                'ip_address' => '127.0.0.1',
+            'user_agent' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36',
+                'deleted_at' => NULL,
+                'created_at' => '2025-10-29 21:09:10',
+                'updated_at' => '2025-10-29 21:09:10',
+            ),
+            402 => 
+            array (
+                'id' => 403,
+                'user_id' => 2,
+                'username' => 'rifqi',
+                'activity' => 'Update Roles',
+                'model_type' => 'Modules\\Settings\\Models\\Roles',
+                'model_id' => '1',
+                'changes' => NULL,
+                'url_access' => 'http://127.0.0.1:8000/settings/roles/1/permission',
+                'ip_address' => '127.0.0.1',
+            'user_agent' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36',
+                'deleted_at' => NULL,
+                'created_at' => '2025-10-29 21:09:28',
+                'updated_at' => '2025-10-29 21:09:28',
+            ),
         ));
         
         

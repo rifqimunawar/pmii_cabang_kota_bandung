@@ -235,14 +235,14 @@ class AgendasTableSeeder extends Seeder
                 'tingkat' => 'komisariat',
                 'status_terlaksana' => 'Terlaksana',
                 'jumlah_peserta' => '90',
-                'peserta' => '["42","13"]',
+                'peserta' => '["44","41","42","13"]',
                 'evaluasi' => '90',
                 'created_by' => 'rifqi',
                 'updated_by' => 'rifqi',
                 'deleted_by' => NULL,
                 'deleted_at' => NULL,
                 'created_at' => '2025-10-09 21:41:41',
-                'updated_at' => '2025-10-09 23:34:49',
+                'updated_at' => '2025-10-29 20:45:01',
             ),
             9 => 
             array (

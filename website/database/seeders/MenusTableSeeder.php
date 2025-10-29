@@ -515,6 +515,22 @@ class MenusTableSeeder extends Seeder
                 'created_at' => '2025-10-10 16:40:16',
                 'updated_at' => '2025-10-10 16:40:16',
             ),
+            31 => 
+            array (
+                'id' => 66,
+                'title' => 'Template CRUD',
+                'url' => '/master/template_crud',
+                'icon' => NULL,
+                'caret' => 0,
+                'is_aktif' => 1,
+                'parent_id' => 11,
+                'created_by' => 'rifqi',
+                'updated_by' => 'unknown',
+                'deleted_by' => NULL,
+                'deleted_at' => NULL,
+                'created_at' => '2025-10-29 21:09:10',
+                'updated_at' => '2025-10-29 21:09:10',
+            ),
         ));
         
         

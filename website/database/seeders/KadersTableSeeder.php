@@ -76,10 +76,10 @@ class KadersTableSeeder extends Seeder
                 'thn_pkn' => NULL,
                 'created_by' => 'rifqi',
                 'updated_by' => 'unknown',
-                'deleted_by' => NULL,
-                'deleted_at' => NULL,
+                'deleted_by' => 'rifqi',
+                'deleted_at' => '2025-10-29 21:01:49',
                 'created_at' => '2025-10-07 10:02:06',
-                'updated_at' => '2025-10-07 10:02:06',
+                'updated_at' => '2025-10-29 21:01:49',
             ),
             2 => 
             array (
@@ -107,10 +107,10 @@ class KadersTableSeeder extends Seeder
                 'thn_pkn' => NULL,
                 'created_by' => 'rifqi',
                 'updated_by' => 'unknown',
-                'deleted_by' => NULL,
-                'deleted_at' => NULL,
+                'deleted_by' => 'rifqi',
+                'deleted_at' => '2025-10-29 21:01:44',
                 'created_at' => '2025-10-07 10:02:06',
-                'updated_at' => '2025-10-07 10:02:06',
+                'updated_at' => '2025-10-29 21:01:44',
             ),
             3 => 
             array (
